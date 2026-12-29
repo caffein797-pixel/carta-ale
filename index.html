@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Para Ale</title>
+<meta name="claude:search" content="Una carta en forma de cuento ilustrado, con escenas en acuarela que se van revelando al bajar. Cada escena tiene un diálogo corto escrito a mano sobre papel crema, y al final viene una carta. Parecido a un libro infantil de fábulas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Pinyon+Script&family=Homemade+Apple&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#f7eedf;--ink:#2b2118;--soft:#7a6553;--wash:#e8c9a8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Cormorant Garamond",Georgia,serif;overflow-x:clip;
+background-image:radial-gradient(rgba(120,90,60,.05) 1px,transparent 1px),radial-gradient(rgba(120,90,60,.04) 1px,transparent 1px);background-size:7px 7px,13px 13px;background-position:0 0,3px 5px}
+main{max-width:720px;margin:0 auto;padding:0 20px}
+.hand{font-family:Caveat,"Comic Sans MS",cursive;font-weight:500}
+header{min-height:92vh;display:grid;place-content:center;text-align:center;padding:40px 0}
+header h1{font-family:"Pinyon Script",cursive;font-weight:400;font-size:clamp(58px,15vw,100px);line-height:1.1;margin:0}
+header p{font-style:italic;color:var(--soft);font-size:20px;margin:14px 0 0}
+.hint{margin-top:56px;color:var(--soft);font-size:22px;line-height:1;display:flex;justify-content:center;gap:14px;animation:b 2s ease-in-out infinite}
+@keyframes b{0%,100%{transform:translateY(-6px);opacity:.5}50%{transform:translateY(8px);opacity:1}}
+section.scene{min-height:100vh;display:grid;align-content:center;gap:18px;padding:60px 0}
+.dlg{font-family:"Homemade Apple",cursive;font-size:clamp(19px,4.6vw,27px);line-height:1.6;color:#33251a}
+.dlg p{margin:0}
+.dlg .b{text-align:end;margin-top:10px}
+.pic{position:relative;aspect-ratio:1;width:100%}
+.pic img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
+.ph{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;color:var(--soft);
+background:radial-gradient(ellipse 60% 45% at 50% 55%,rgba(232,201,168,.75),transparent 70%),radial-gradient(ellipse 35% 25% at 30% 35%,rgba(170,190,215,.35),transparent 70%)}
+.ph b{font-family:Caveat,cursive;font-size:30px;color:var(--ink);font-weight:500}
+.cap{text-align:center;font-style:italic;color:var(--soft);font-size:16px;letter-spacing:.02em;margin:0}
+.tale{font-size:clamp(19px,4.8vw,22px);line-height:1.6;margin:0;text-align:center;text-wrap:pretty}
+.scene .tale:first-of-type::first-letter{font-family:"Pinyon Script",cursive;font-size:2.2em;line-height:0}
+.moral{min-height:70vh;display:grid;place-content:center;text-align:center;padding:40px 0}
+.moral small{font-style:italic;color:var(--soft);font-size:17px}
+.moral p{font-family:"Pinyon Script",cursive;font-size:clamp(28px,7.4vw,40px);line-height:1.35;margin:0;max-width:600px}
+.fade{opacity:0;transform:translateY(24px);transition:opacity 1.1s ease,transform 1.1s ease}
+.fade.in{opacity:1;transform:none}
+.letter{padding:80px 0 120px}
+.letter h2{font-family:"Pinyon Script",cursive;font-weight:400;font-size:50px;margin:0 0 16px;text-align:center}
+.letter .card{background:#fbf5ea;border:1px solid #e3d3bd;padding:clamp(22px,5vw,44px);box-shadow:0 10px 30px rgba(90,60,30,.08)}
+.letter .card p{font-family:"Pinyon Script",cursive;font-size:clamp(25px,5.8vw,31px);line-height:1.45;margin:0 0 18px;color:#3a2a1c}
+.sign{text-align:end}
+footer{text-align:center;padding:0 0 60px;font-style:italic;color:var(--soft)}
+@media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}.hint{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Alessandra</h1>
+  <p>Una fábula pequeñita de nosotros dos</p>
+  <div class="hint" aria-hidden="true"><span>↓</span><span>↓</span></div>
+</header>
+<div id="scenes"></div>
+<section class="moral fade">
+  <p>Estos chicos somos tú y yo, puedo decirte con certeza que te amo y hasta que ese día llegue, te mando muchos abrazos desde acá, mi vida.</p>
+</section>
+<section class="letter fade">
+  <div class="card">
+    <p>Querida Ale:</p>
+    <p>Este cuento tiene pocas páginas aún, pero cada una me parece tan linda como cualquiera, después de conocerte mi mundo se llenó de colores que antes eran grises y te adueñaste rápidamente de mi corazón, tu corazón ahora y no tengo intención de recuperarlo.</p>
+    <p>Deseo que sigamos llenando más páginas de este libro con la misma gentileza de siempre y agradezco infinitamente a Dios que llegaras a mi vida. Mientras seguiré pensándote y soñándote, tratando de hacerte feliz en cada ocasión porque tu felicidad y tu sonrisa son mi luz favorita en este mundo.</p>
+    <p class="sign">Te amo siempre, amor de mi vida</p>
+  </div>
+</section>
+<footer>hecho con mucho cariño</footer>
+</main>
+<script>
+{
+const S=[
+ ['1','Antes de conocernos',['—¿Quién estará allá afuera?','—No lo sé.'],'',['Había una vez dos corazones lejos uno del otro y aunque aún no se conocían, esperaban hacerlo algún día.']],
+ ['2','El primer mensaje',['—¿Hola?','—Uajaja, hola.'],'',['Una tarde de septiembre, el chico juntó todo su valor en la punta de un dedo y le escribió.','Aquel día sin imaginarlo, con una sola risa, esta chica de cabello miel ya se había robado el corazón del chico.']],
+ ['3','La primera llamada',['—¿Me escuchas?','—Siempre.'],'',['Luego llegó la primera llamada. Sus voces se encontraron a mitad del camino, y desde entonces un hilo dorado que nadie más podía ver quedó atado entre los dos.']],
+ ['5','Un Snoopy y unos anillos',['—Para que lo abraces cuando no esté.','—Y estos, para cuidarnos siempre.'],'',['Como todavía no podían tomarse de la mano, se mandaron regalos que hicieran ese trabajo: ella le dio un Snoopy que lo cuidaría esas noches frías, y él le dio unos anillos para que nunca se sintiera sola.']],
+ ['4','El sí',['—¿Quieres ser mi novia?','—Sí.'],'20 de diciembre',['El cariño entre los dos creció y creció sin medida, una noche fría de diciembre llegó una pregunta con una promesa…']],
+ ['6','Por fin',['—¿Y si tarda en llegar este día?','—Esperaremos.'],'El día que nos cumplamos ese deseo',['Los dos ya saben cómo continúa esta historia y aunque no todo sea color pastel, su cariño y su respeto podrán con toooooodo…']]
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('scenes').innerHTML=S.map(([n,t,[a,b],cap,tale])=>`
+<section class="scene fade">
+  <div class="dlg"><p>${esc(a)}</p><p class="b">${esc(b)}</p></div>
+  <div class="pic"><div class="ph"><b>Ilustración</b><span>${esc(t)}</span></div><img src="img/escena-${n}.webp" alt="${esc(t)}" onerror="this.remove()"></div>
+  ${cap?`<p class="cap">${esc(cap)}</p>`:''}
+  ${tale.map(t=>`<p class="tale">${esc(t)}</p>`).join('')}
+</section>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+}
+</script>
+</body>
+</html>
